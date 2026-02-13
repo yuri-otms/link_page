@@ -7,4 +7,5 @@ services:
       - ./app:/app
     environment:
       - BUNDLE_PATH=/bundle
+    working_dir: /app
     tty: true
