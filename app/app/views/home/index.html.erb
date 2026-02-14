@@ -1,2 +1,10 @@
-<h1>Home#index</h1>
-<p>Find me in app/views/home/index.html.erb</p>
+<h1><%= @message %></h1>
+<ul>
+  <% @numbers.each do |number| %>
+    <li><%= number %></li>
+  <% end %>
+</ul>
+<p>Name: <%= @user[:name] %></p>
+<p>Time: <%= @time.strftime("%Y-%m-%d %H:%M:%S") %></p>
+
+
