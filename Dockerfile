@@ -7,7 +7,7 @@ RUN apt-get update -y && apt-get install -y \
   libsqlite3-dev \
   && rm -rf /var/lib/apt/lists/*
 
-WORKDIR /app
+WORKDIR /workspace/app
 
 RUN gem update --system && gem install bundler
 

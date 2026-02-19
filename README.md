@@ -1,2 +1,5 @@
-# rails_learning
-Ruby on Rails学習用レポジトリ
+# link_page
+Ruby on Rails
+
+1ページのリンク集の管理画面
+

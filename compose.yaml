@@ -4,7 +4,7 @@ services:
     ports:
       - "3000:3000"
     volumes:
-      - ./app:/app
+      - .:/workspace
       - bundle:/bundle
     environment:
       - BUNDLE_PATH=/bundle
@@ -13,8 +13,8 @@ services:
       - DB_NAME=rails_learning_development
       - DB_USERNAME=rails
       - DB_PASSWORD=rails_password
-    working_dir: /app
-    command: bin/rails server -b 0.0.0.0 -p 3000
+    working_dir: /workspace/app
+    command: bash -lc "rm -f tmp/pids/server.pid && bundle exec rails server -b 0.0.0.0 -p 3000"
     tty: true
     depends_on:
       - db
